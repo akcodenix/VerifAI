@@ -1,84 +1,87 @@
 # VerifAI
 A smart digital certificate verification platform that uses unique QR codes to generate, manage, and verify certificates instantly. Built using AWS services to prevent fake certificates, ensure authenticity, and make certificate verification simple, fast, and secure.
-Real Paper – Digital Certificate Verification System
-A secure, QR-based platform for issuing, managing, and verifying digital certificates.
-Overview
-Real Paper aims to make certificate issuance and verification easier, faster, and more reliable. Certificates can be forged or altered, and checking them manually can take time. This project provides a way for authorized organizations to issue digital certificates and for anyone with a certificate link or QR code to check its status.
-Problem Statement
-- Fake certificates can be created and shared.
-- Genuine certificates may be altered.
-- Manual verification can be slow and difficult to manage, especially for large events.
-Proposed Solution
-The platform allows authorized organizations, such as colleges and event organizers, to generate certificates in bulk. Each certificate receives a unique ID and QR code. When the QR code is scanned, a verification page displays the certificate's details and current status.
-Key Features
-- QR Code Verification: Scan a certificate's unique QR code to check its authenticity and status.
-- Bulk Certificate Generation: Upload participant details and generate certificates for multiple recipients.
-- Certificate Management: View and manage issued certificates.
-- Status and History Tracking: Record relevant certificate actions, such as changes or withdrawal, so the verifier can see the current status.
-- Access Control: Restrict certificate issuance to authorized organizations or administrators.
-Intended Users
-- Students and certificate recipients
-- College clubs and event organizers
-- Recruiters and employers
-- College administration
+Real Paper – Digital Certificate Verification
+A simple and secure way to issue, manage, and verify digital certificates using unique QR codes.
+Features
+- QR Code Verification: Every certificate gets a unique QR code. Scan it to open a verification page and check whether the certificate is genuine.
+- Bulk Certificate Generation: Organizers can upload a list of participants and generate certificates for everyone at once.
+- Certificate Status: Check whether a certificate is valid, invalid, or withdrawn.
+- Certificate History: Keep a record of important certificate actions, such as updates or withdrawal.
+- Admin Access: Only authorized organizations and administrators can issue certificates.
+- Privacy Protection: Show only the information needed to verify a certificate.
 How It Works
-1. An authorized organization signs in.
-2. The organization enters recipient and event details or uploads a participant list.
-3. The system generates a certificate for each recipient.
-4. Each certificate is assigned a unique verification ID and QR code.
-5. A recipient can share or download the certificate.
-6. A verifier scans the QR code or opens its verification link.
-7. The verification page displays the certificate details and status, such as Valid, Invalid, or Withdrawn.
-Planned AWS Services
-The following AWS services are planned for the project. The final services may change as implementation progresses.
-AWS Service	Intended use
-AWS Lambda	Run backend functions without managing servers
-Amazon S3	Store certificate files and related assets
-Amazon DynamoDB	Store certificate records and metadata
-AWS Key Management Service (KMS)	Manage encryption keys and protect sensitive data
-Amazon API Gateway	Provide APIs between the frontend and backend
-Amazon Cognito	Manage user sign-in and authentication
-Amazon Simple Email Service (SES)	Send certificates or notifications by email
-Amazon CloudFront	Deliver the website and static content
-AWS Step Functions	Coordinate multi-step workflows
-AWS CloudTrail	Record activity in the AWS account
+1. An authorized college, club, or event organizer signs in.
+2. The organizer enters participant details or uploads a list.
+3. The platform generates a certificate for each participant.
+4. Each certificate receives a unique ID and QR code.
+5. The recipient downloads or shares the certificate.
+6. Anyone can scan the QR code to open its verification page.
+7. The page displays the certificate details and its current status.
+AWS Services
+The project is planned to use the following AWS services:
+Service	Purpose
+AWS Lambda	Runs backend code and application functions.
+Amazon S3	Stores certificate files and related assets.
+Amazon DynamoDB	Stores certificate records and details.
+AWS KMS	Helps protect data using encryption keys.
+Amazon API Gateway	Connects the frontend with backend services.
+Amazon Cognito	Handles user sign-in and authentication.
+Amazon SES	Sends certificates and notifications by email.
+Amazon CloudFront	Delivers website content efficiently.
+AWS Step Functions	Coordinates multi-step workflows.
+AWS CloudTrail	Records activity in the AWS account.
 
 
-Security and Privacy
-- Only authorized users should be able to issue certificates.
-- Verification pages should show only the information needed to verify a certificate.
-- Sensitive data should be protected using appropriate access controls and encryption.
-- Certificate status and relevant changes should be recorded so that verifiers can identify withdrawn or modified records.
+Installation
+This project is currently being developed. Setup instructions will be added once the application code and deployment process are ready.
+Prerequisites
+- A GitHub account
+- An AWS account
+- Git installed on your computer
+- The tools and dependencies listed by the project once development is complete
+Clone the Repository
+git clone <repository-url>
+cd <repository-folder>
+Replace <repository-url> and <repository-folder> with your repository details.
+Usage
+Once the application is available:
+1. Sign in using an authorized account.
+2. Add certificate and participant details.
+3. Generate and issue the certificates.
+4. Scan a certificate's QR code to verify it.
+5. Check the verification page for its status.
+Security
+- Only trusted and authorized issuers should be able to create certificate records.
+- Verification pages should reveal only the details required for the check.
+- Sensitive information and AWS credentials must be protected.
+- Never commit passwords, secret keys, access tokens, or other credentials to GitHub.
 Project Structure
-The repository may be organized as follows:
+The repository is expected to follow a structure similar to this:
 real-paper/
 ├── frontend/       # Website and user interface
-├── backend/        # Application and API logic
-├── aws/            # AWS infrastructure and configuration
-├── database/       # Database schemas, scripts, or documentation
-├── certificates/   # Certificate templates and sample assets
-└── README.md       # Project documentation
-Update this structure to match the files and folders actually added to the repository.
-Getting Started
-This project is under development. Setup instructions will be added when the application structure, dependencies, and deployment process are finalized.
-
-When contributing, check the relevant folder's documentation and avoid committing credentials, access keys, or other secrets.
-Project Status
-Status: In development / hackathon prototype.
-
-Features, AWS services, and implementation details may change as the project develops.
+├── backend/        # Backend logic and APIs
+├── aws/            # AWS configuration and infrastructure
+├── database/       # Database scripts and documentation
+├── certificates/   # Certificate templates and sample files
+└── README.md
+The folders can be adjusted as the project develops.
 Contributing
-Contributions from team members are welcome.
+Team members can contribute by following these steps:
 1. Clone the repository.
-2. Create a separate branch for your work.
+2. Create a new branch for your task.
 3. Make and test your changes.
-4. Commit your changes with a clear message.
-5. Push your branch and open a pull request for review.
-Please coordinate with the team before changing shared architecture, AWS resources, or database structures.
-Team
-Souradeep Panda-https://github.com/ProRick2358Y
-Nilayan-https://github.com/NilayanSingh
-Ayush-https://github.com/Alexy-ak0
+4. Commit your work with a clear message.
+5. Push your branch and open a pull request.
+Please coordinate with the team before making changes to shared AWS resources or database structures.
+Credits
+Developed as a team project for the AWS hackathon.
+## Team
 
-License
-This project is licensed under the GNU General Public License v3.0 (GPL-3.0). See the LICENSE file for the full license text.
+- **Souradeep Panda** — [GitHub](https://github.com/ProRick2358Y)
+- **Nilayan** — [GitHub](https://github.com/NilayanSingh)
+- **Ayush** — [GitHub](https://github.com/Alexy-ak0)
+
+## License
+
+This project is licensed under the **GNU General Public License v3.0 (GPL-3.0)**. See the [`LICENSE`](LICENSE) file for the full license text.
+
