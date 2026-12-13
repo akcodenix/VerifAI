@@ -29,11 +29,13 @@ Amazon CloudFront	Delivers website content efficiently.
 AWS Step Functions	Coordinates multi-step workflows.
 AWS CloudTrail	Records activity in the AWS account.
 
-AI Integration
-Grok AI (by xAI) is used in the project to provide AI-powered capabilities.
-Installation
-This project is currently being developed. Setup instructions will be added once the application code and deployment process are ready.
+## AI Integration
 
+**Groq AI** is used in the project to provide AI-powered capabilities through the Groq API.
+
+## Installation
+
+This project is currently being developed. Setup instructions will be added once the application code and deployment process are ready.
 Prerequisites
 - A GitHub account
 - An AWS account
