@@ -28,10 +28,12 @@ Amazon SES	Sends certificates and notifications by email.
 Amazon CloudFront	Delivers website content efficiently.
 AWS Step Functions	Coordinates multi-step workflows.
 AWS CloudTrail	Records activity in the AWS account.
+
 AI Integration
 Grok AI (by xAI) is used in the project to provide AI-powered capabilities.
 Installation
 This project is currently being developed. Setup instructions will be added once the application code and deployment process are ready.
+
 Prerequisites
 - A GitHub account
 - An AWS account
@@ -79,5 +81,6 @@ Team
 - Nilayan Singh — GitHub
 - Ayush Kumar Mahapatra — GitHub
 - Aaradhiya Kannoujia — GitHub
+
 License
 This project is licensed under the GNU General Public License v3.0 (GPL-3.0). See the LICENSE file for the full license text.
